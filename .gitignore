@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# YOLO models (auto-downloaded on first run)
+*.pt
+*.onnx
+models/
+
+# Test videos
+*.mp4
+
+# Runtime data
+event_buffer_backup.json
+storage/
+nul
+
+# PlatformIO build cache
+.pio/
+
+# IDE
+.vscode/
+*.code-workspace

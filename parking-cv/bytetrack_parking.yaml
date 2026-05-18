@@ -1,0 +1,13 @@
+# ByteTrack config tuned for toy vehicle detection with low-quality ESP32-CAM
+# Key changes from default:
+# - Lower thresholds to catch low-confidence detections (toy cars)
+# - Longer track_buffer to survive intermittent detection gaps
+# - Lower new_track_thresh to start tracks from weak detections
+
+tracker_type: bytetrack
+track_high_thresh: 0.15    # (default 0.25) Lower to match our confidence threshold
+track_low_thresh: 0.05     # (default 0.1) Catch very faint detections in second stage
+new_track_thresh: 0.15     # (default 0.25) Allow new tracks from low-conf detections
+track_buffer: 90           # (default 30) Keep lost tracks alive 9 seconds at 10fps
+match_thresh: 0.7          # (default 0.8) More lenient matching for noisy bboxes
+fuse_score: True           # Fuse detection score with IoU for better matching

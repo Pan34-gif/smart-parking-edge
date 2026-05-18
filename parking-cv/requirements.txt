@@ -1,0 +1,18 @@
+# Smart Parking System - Edge AI Dependencies
+# Install with: pip install -r requirements.txt
+
+# Computer Vision
+opencv-python
+numpy
+
+# YOLOv8 Object Detection
+ultralytics
+
+# HTTP Requests
+requests
+
+# MQTT Client (local broker bridge for ESP32 Display)
+paho-mqtt
+
+# Additional utilities
+pillow

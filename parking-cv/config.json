@@ -1,0 +1,52 @@
+{
+  "backend_url": "https://your-backend-url.up.railway.app/api",
+  "agent_token": "<paste-token-from-admin-ui>",
+  "video_source": "http://smartparking-cam.local:81/stream",
+  "model_name": "yolov8s.pt",
+  "confidence_threshold": 0.15,
+  "target_classes": [
+    "car",
+    "truck",
+    "bus",
+    "motorcycle"
+  ],
+  "scan_ports": [80, 81, 554, 8080],
+  "scan_interval_seconds": 300,
+  "retry_interval_seconds": 2,
+  "request_timeout_seconds": 30,
+  "buffer_file": "event_buffer_backup.json",
+  "mqtt_broker": "localhost",
+  "mqtt_port": 1883,
+  "mqtt_topic_config": "parking/config/",
+  "mqtt_topic_capacity": "parking/capacity",
+  "mqtt_username": "",
+  "mqtt_password": "",
+  "zones": [
+    {
+      "id": "entry-main",
+      "type": "entry",
+      "p1": {
+        "x": 0.0,
+        "y": 0.3
+      },
+      "p2": {
+        "x": 1.0,
+        "y": 0.3
+      },
+      "flipDirection": false
+    },
+    {
+      "id": "exit-main",
+      "type": "exit",
+      "p1": {
+        "x": 0.0,
+        "y": 0.5
+      },
+      "p2": {
+        "x": 1.0,
+        "y": 0.5
+      },
+      "flipDirection": false
+    }
+  ]
+}
